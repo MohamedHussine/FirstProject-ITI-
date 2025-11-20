@@ -1,0 +1,372 @@
+/* Globel  */
+*{
+    margin: 0;
+    padding: 0;
+}
+/* Start my website */
+.main{
+   width: 100%;
+   /* background-image: linear-gradient(to left,rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%); */
+   background-image: url("../Images/flat-lay-desktop-with-agenda-magnifying-glass.jpg");
+   background-position: center;
+   background-size: cover;
+   height: 109vh;
+   background-attachment: fixed;
+}
+/* Start navbar content */
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+}
+.Icons{
+    width: 200px;
+    float: left;
+    height: 70%;
+}
+.logo{
+    color: #ff7200;
+    font-family: Arial;
+    font-size: 30px;
+    padding-left: 20px;
+    float: left;
+    padding-top: 10px;
+}
+.manu{
+    width: 400px;
+    float: left;
+    height: 70%;
+}
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+ul li{
+    list-style: none;
+    margin-top: 25px;
+    margin-left: 62px;
+    font-size: 15px;
+}
+ul li a{
+    text-decoration: none;
+    color: white;
+    font-family: Arial;
+    font-weight: bold;
+    transition:0.4ms ease-in-out;
+}
+ul li a:hover{
+    color: #ff7200;
+}
+.search{
+    width: 330px;
+    float: left;
+    margin-left: 270px;
+}
+.srch{
+    width: 200px;
+    height: 40px;
+    background: transparent;
+    font-family: 'Times New Roman';
+    color: #fff;
+    border: 1px solid #ff7200;
+    border-right: none;
+    margin-top: 13px;
+    font-size: 16px;
+    padding: 10px;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+}
+.btn{
+    width: 100px;
+    height: 40px;
+    background: #ff7200;
+    font-size: 15px;
+    font-weight: bold;
+    border: 2px solid #ff7200;
+    margin-top: 13px;
+    color: #fff;
+    padding: 10px;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+}
+.btn:focus,
+.srch:focus{
+    outline: none;
+}
+/* End navbar content */
+
+/* Start my content of home page */
+.content{
+    width: 1200px;
+    height: auto;
+    margin: auto;
+    position: relative;
+    color: #fff;
+}
+div.content>p{
+    padding-left: 20px;
+    padding-bottom: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+div.content>h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+    font-weight: bold;
+    padding-left: 20px;
+    margin-top: 150px;
+}
+.content button.btn{
+    width: 200px;
+    height: 40px;
+    background-color: #ff7200;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+button.btn a{
+    color: black;
+    text-decoration: none;
+}
+.content>button:hover{
+    background-color: #fff;
+}
+.content span{
+    color: #ff7200;
+    font-size: 60px;
+}
+.form{
+    width: 250px;
+    height: 350px;
+    background-color: rgba(0, 0, 0, 0.7);
+    position: absolute;
+    top: -20px;
+    left: 870px;
+    border-radius: 10px;
+    padding: 25px;
+}
+.form h2{
+    width: 220px;
+    font-family: sans-serif;
+    font-size: 22px;
+    color: #ff7200;
+    background-color: #fff;
+    border-radius: 10px;
+    margin: 2px;
+    padding: 8px;
+    text-align: center;
+}
+div.form input{
+    width: 240px;
+    height: 35px;
+    font-family: sans-serif;
+    font-size: 15px;
+    color: #fff;
+    background-color: transparent;
+    border-bottom: 1px solid #ff7200;
+    margin-top: 20px;
+   
+}
+div.form input:focus{
+    outline: none;
+}
+div.form input::placeholder{
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+div.form button.btn2{
+    width: 240px;
+    height: 40px;
+    background-color: #ff7200;
+    color: #fff;
+    border: none;
+    margin-top: 30px;
+    font-size: 20px;
+    border-radius: 10px;
+
+}
+div.form button.btn2:hover,
+button.btn:hover{
+    background-color: #fff;
+    color: #ff7200;
+
+}
+.form .link{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    text-align: center;
+    padding-top: 20px;
+
+}
+.form .link a{
+   text-decoration: none;
+   color: #ff7200;
+}
+.form p.loginW{
+    padding-top: 15px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+.icons a{
+    text-decoration: none;
+    color: #fff;
+}
+.icons i{
+    color: #fff;
+    font-size: 30px;
+    padding-left: 15px;
+    padding-top: 5px;
+}
+.icons i:hover{
+    color: #ff7200;
+}
+/* End my content of home page */
+/* start sections */
+div.sections{
+    width: 1200px;
+    margin: auto;
+}
+/* Start about section */
+div.about{
+    margin-top: 30px;
+}
+.sections h2{
+    color: #ff7200;
+    font-family: Arial;
+    font-size: 30px;    
+}
+div.about p{
+    margin-top: 10px;
+    color:black;
+    padding: 5px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+div.about p::selection{
+    background-color: #ff7200;
+    color: #fff;
+}
+/* End about section */
+/* Start service section */
+div.service{
+    margin-top: 50px;
+    text-align: center;
+    background-color: #eee;
+}
+div.service h2
+{
+    padding: 25px;
+    font-weight: bold;
+}
+div.service>div{
+    padding: 20px;
+    text-align: center;
+    background-color: #eee;
+    display: inline-block;
+}
+div.service img{
+    width: 90px;
+    padding: 20px;
+    text-align: center;
+    border: none;  
+}
+div.service>div h3{
+    font-size: 30px;
+    padding: 10px;
+    color: #ff7200;
+}
+div.service>div p{
+    font-size: 17px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-style: oblique;
+}
+/* End service section */
+/* Start our design section */
+div.design{
+    margin-top: 50px;
+
+}
+button.specialbutton{
+    width: 400px;
+    height: 50px;
+    background-color: #ff7200;
+    color: #fff;
+    border: none;
+    margin-top: 30px;
+    margin-left: 20px;
+    font-size: 30px;
+    border-radius: 10px;
+}
+table{
+    width: 100%;
+    height: 100px;
+    margin-top: 40px;
+}
+table tr{
+    width: 300px;
+    padding: 5px;
+}
+div.design h2
+{
+    text-align: center;
+}
+/* End our design section */
+/* Start contact us section */
+div.contact{
+    margin-top: 50px;
+   
+}
+div.contact h2{
+    text-align: center;
+}
+div.contact div{
+    margin-top: 30px;
+}
+div.contact div>form{
+    display: inline-block;
+    width: 500px;
+    padding-left: 20px;
+      
+}
+div.contact div>form input{
+    width: 500px;
+    height: 40px;
+    margin-top: 30px;
+    font-size: 20px;
+    border-radius: 10px;
+    padding-left: 5px;
+}
+div.contact input[placeholder="Message"]{
+    height: 70px;
+}
+div.contact div.image{
+    width: 500px;
+    float: left;
+}
+
+div.contact input[type="submit"]{
+    background-color: #ff7200;
+    font-size: 35px;
+    font-weight: bold;
+    color: #fff;
+    border: none;
+}
+div.contact input[type="submit"]:hover{
+    background-color: #fff;
+    color: black;
+}
+/* End contact us section */
+/* End sections */
+/* Footer style */
+footer{
+    margin-top: 40px;
+    background-color: #000000a5;
+    color: white;
+    font-size: 25px;
+    text-align: center;
+}
+/* end my website */
